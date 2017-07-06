@@ -1,8 +1,9 @@
 ### PullToRefresh Feature
  - thanks to **jamesmontemagno** for this feature, i only changed a few codes for implement to my Library,so now it calls `command.Execute("OnPullToRefresh");` you do not need to determine a command for this.
   ```c#
-// implementation is same with original library but RefreshCommand only should be "{Binding Commands}", 
-// in short this is static value for every CommnandProperty
+// implementation is same with original library but RefreshCommand 
+// should be "{Binding Commands}",in short this is static value
+// for every CommnandProperty
    <layouts:PullToRefreshLayout
         IsPullToRefreshEnabled="True"
         RefreshCommand="{Binding Commands}"
