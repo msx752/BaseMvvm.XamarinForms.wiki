@@ -1,0 +1,1 @@
+[go to next page](https://github.com/msx752/BaseMvvm.XamarinForms/wiki/Using-ViewModel-with-CommandProperty-and-CommandParameter)
