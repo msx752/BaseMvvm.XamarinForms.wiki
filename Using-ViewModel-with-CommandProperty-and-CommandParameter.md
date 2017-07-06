@@ -31,7 +31,7 @@ GetViewModel<BaseViewModel>().Title = "Page Title"; //[NO RESTRCTION]
  ```c#
  //CommandParameter="CustomCmd,true"  
  //before comma: commandName,
- //after comma: whether use IsBusy or not
+ //after comma: whether use IsBusy or not (optional)
  <Button x:Name="BtnCallCmd" 
         Text="Call Command" 
         Command="{Binding Commands}" 
