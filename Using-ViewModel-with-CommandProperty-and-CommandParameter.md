@@ -29,7 +29,9 @@ GetViewModel<BaseViewModel>().Title = "Page Title"; //[NO RESTRCTION]
  
  - or we can use in xaml, do not forget every CustomContentPage and CustomContentView are already binded with BaseViewModel if you not use custom ViewModel
  ```c#
- //CommandParameter="CustomCmd,true"  first: commandName, second: whether use IsBusy or not
+ //CommandParameter="CustomCmd,true"  
+ //before comma: commandName,
+ //after comma: whether use IsBusy or not
  <Button x:Name="BtnCallCmd" 
         Text="Call Command" 
         Command="{Binding Commands}" 
