@@ -17,7 +17,8 @@ public partial class MainPage : CustomContentPage // or CustomContentView
     }
     //or
     //show/hide navigationBar AND sets ViewModel to bindingContext (default ViewModel is BaseViewModel)
-    public MainPage(bool navigationBar, object bindingContextData) : base(navigationBar, bindingContextData)
+    public MainPage(bool navigationBar, object bindingContextData)
+        : base(navigationBar, bindingContextData)
     {
         InitializeComponent();
     }
