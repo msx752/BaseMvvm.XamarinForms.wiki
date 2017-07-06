@@ -22,3 +22,16 @@ public partial class MainPage : CustomContentPage // or CustomContentView
         InitializeComponent();
     }
 }
+```
+- and xaml side
+ ```c#
+ <views:CustomContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:SampleApp"
+             xmlns:views="clr-namespace:BaseMvvm.XamarinForms.Views;assembly=BaseMvvm.XamarinForms"
+             x:Class="SampleApp.Views.MainPage">
+  <views:CustomContentPage.Content>
+    //stacklayout etc..
+  </views:CustomContentPage.Content>
+</views:CustomContentPage>
+ ```
