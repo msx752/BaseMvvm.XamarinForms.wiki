@@ -30,7 +30,8 @@ MvvmMessagingCenter.SendIncomingEvent(this, "testMessage", new { userName = "mus
    #### OnIncomingEvents()
    - handler of **SendIncomingEvent()**
 ```c#
-public override void OnIncomingEvents(ICustomLayout sender, MvvmMessagingCenterEventArgs args)
+public override void OnIncomingEvents(ICustomLayout sender, 
+                         MvvmMessagingCenterEventArgs args)
 {
 object obj = args.Cast<object>(); //custom caster, whatevery you want, you can cast
 DisplayAlert("AnyEvent1", args.MessageId + " " + obj.ToString(), "OK");
