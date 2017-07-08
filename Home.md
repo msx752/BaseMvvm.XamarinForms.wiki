@@ -7,3 +7,6 @@
 #### [PullToRefresh Feature](https://github.com/msx752/BaseMvvm.XamarinForms/wiki/PullToRefresh-Feature)
  
 #### [MvvmMessagingCenter](https://github.com/msx752/BaseMvvm.XamarinForms/wiki/MvvmMessagingCenter)
+
+#### [ChangeMainPage Feature](https://github.com/msx752/BaseMvvm.XamarinForms/wiki/ChangeMainPage-Feature)
+
