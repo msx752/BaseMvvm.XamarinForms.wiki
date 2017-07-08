@@ -38,3 +38,14 @@ GetViewModel<BaseViewModel>().Title = "Page Title"; //[NO RESTRCTION]
         CommandParameter="CustomCmd,true">
 </Button>
  ```
+
+
+# Accessibility
+```c#
+        
+        public override void OnPullToRefresh()
+        {
+            //also you can call sub-control's Command (suppose that SettingsUserView1 is a CustomContentView)
+            SettingsUserView1.CallCommand("OnLoadProfile", true);
+        }
+```
