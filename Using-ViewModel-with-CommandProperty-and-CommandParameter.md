@@ -17,11 +17,11 @@ private void CustomCmdMth()
 {
 this.Title ="Page Title" //[RESTRCTION] if we need to use like this, 
                          //we must call from CTOR otherwise you will 
-                         //get an exception, so we must use GetViewModel<>()
+                         //get an exception, so we must use GetViewModel<>() like below example
 
 GetViewModel<BaseViewModel>().Title = "Page Title"; //[NO RESTRCTION]
                                                     //every Page has default ViewModel 
-                                                    //which names `BaseViewModel`
+                                                    //which is derived from `BaseViewModel`
 
 //it can be works async if set TRUE,  CallCommand("CustomCmd", True);
 }
